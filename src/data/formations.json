@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "category": "VTC",
+    "title": "Formation VTC Initiale",
+    "description": "Obtenez votre carte professionnelle VTC avec notre formation complète certifiée Qualiopi.",
+    "duration": "14 jours",
+    "price": 1990,
+    "sessions": [
+      { "date": "14 Avril 2026", "places": 8, "total": 12 },
+      { "date": "12 Mai 2026", "places": 5, "total": 12 },
+      { "date": "9 Juin 2026", "places": 11, "total": 12 }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "VTC",
+    "title": "Formation Continue VTC",
+    "description": "Stage de recyclage obligatoire tous les 5 ans pour renouveler votre carte VTC.",
+    "duration": "2 jours",
+    "price": 490,
+    "sessions": [
+      { "date": "7 Avril 2026", "places": 6, "total": 15 }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Internationale",
+    "title": "Formation Mobilité Internationale",
+    "description": "Développez votre activité VTC à l'international avec notre programme spécialisé.",
+    "duration": "5 jours",
+    "price": 1490,
+    "sessions": [
+      { "date": "5 Mai 2026", "places": 10, "total": 10 }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "E-learning",
+    "title": "E-learning Préparation Examen VTC",
+    "description": "Préparez l'examen VTC à votre rythme avec notre plateforme e-learning complète.",
+    "duration": "Accès 3 mois",
+    "price": 299,
+    "sessions": [
+      { "date": "Accès immédiat", "places": 50, "total": 50 }
+    ]
+  }
+]
